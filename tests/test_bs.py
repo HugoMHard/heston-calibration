@@ -5,7 +5,7 @@ from bs import bs_price, implied_vol
 
 
 def test_known_value():
-    # F=K=100, T=1, sigma=20%, sans actualisation : 100 * (2 N(0.1) - 1)
+    # F=K=100, T=1, sigma=20%, no discounting: 100 * (2 N(0.1) - 1)
     assert bs_price(100, 100, 1, 0.2, 1) == pytest.approx(7.9656, abs=1e-4)
 
 
