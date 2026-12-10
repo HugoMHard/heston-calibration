@@ -6,3 +6,4 @@ yfinance
 statsmodels
 pyarrow
 pytest
+ipykernel
